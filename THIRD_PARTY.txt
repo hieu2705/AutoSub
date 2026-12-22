@@ -1,0 +1,9 @@
+COMPONENTS / SOURCES (downloaded separately for a source installation)
+Python 3.12: runtime/LICENSE.txt — https://www.python.org/
+Libraries and their metadata/licenses: runtime/Lib/site-packages/*dist-info/
+PyTorch and CUDA runtime libraries: https://pytorch.org/
+FFmpeg/ffprobe: ffmpeg/LICENSE, ffmpeg/README.txt — https://www.gyan.dev/ffmpeg/builds/
+Whisper model: https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo
+Translation: https://huggingface.co/facebook/m2m100_418M
+The original portable distribution supplies Microsoft C++ runtime DLLs in runtime/.
+The source installer uses Python 3.12 and a local virtual environment in runtime/.
