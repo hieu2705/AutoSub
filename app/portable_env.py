@@ -10,7 +10,7 @@ _site_loaded=False
 def configure():
     global _site_loaded
     data=ROOT/'data'
-    for name in ('profile','tmp','torch','numba','torchinductor','triton'):
+    for name in ('profile/Desktop','tmp','torch','numba','torchinductor','triton'):
         (data/name).mkdir(parents=True,exist_ok=True)
     os.environ.update(
         AUTOSUB_PORTABLE_ROOT=str(ROOT),
