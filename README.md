@@ -1,8 +1,18 @@
 # AutoSub Studio
 
-Tạo và dịch phụ đề trên Windows 10/11 64-bit. Kéo video, âm thanh hoặc cả thư mục vào cửa sổ, chọn ngôn ngữ rồi bấm **Bắt đầu xử lý**. AutoSub dùng Whisper turbo để nhận dạng và xuất SRT, VTT hoặc TXT.
+Tạo và dịch phụ đề trên Windows 10/11 64-bit. Kéo video, âm thanh hoặc cả thư mục vào một tab, chọn ngôn ngữ rồi bấm **Chạy tab này**. AutoSub dùng Whisper turbo để nhận dạng và xuất SRT, VTT hoặc TXT.
 
 **[Tải mã nguồn](https://github.com/hieu2705/AutoSub/archive/refs/heads/main.zip)** · **[Bản phát hành](https://github.com/hieu2705/AutoSub/releases/latest)**
+
+## Làm nhiều video cùng lúc
+
+1. Bấm **Mỗi file một tab…** (`Ctrl+O`) để mở nhiều video riêng biệt. Dùng **+ Tab mới** (`Ctrl+T`) nếu muốn gom nhiều file vào một tab để xử lý lần lượt.
+2. Chọn ngôn ngữ, định dạng và thư mục lưu cho từng tab. Tab mới kế thừa cài đặt của tab đang xem.
+3. Đặt **Chạy cùng lúc** từ 1 đến 3 tab rồi bấm **Chạy tất cả**. Mặc định 2 tab chạy song song, các tab còn lại chờ đến lượt. Chọn 1 tab nếu máy thiếu RAM hoặc bộ nhớ GPU.
+
+Mỗi tab có tiến độ và nhật ký riêng. Dùng **Dừng tab**, **Huỷ chờ** hoặc `Ctrl+W` để đóng tab hiện tại. Các tab khác vẫn tiếp tục. AutoSub cảnh báo nếu hai tác vụ dùng chung file nguồn hoặc trùng tên đầu ra trong cùng thư mục.
+
+**Chạy tất cả** bỏ qua các tab đã xong nếu danh sách file và cài đặt chưa đổi. Bấm **Chạy tab này** để xử lý lại.
 
 ## Cài lần đầu
 
@@ -16,7 +26,7 @@ Tạo và dịch phụ đề trên Windows 10/11 64-bit. Kéo video, âm thanh h
 
 Với bản cũ chưa có nút cập nhật, đóng AutoSub, sao lưu thư mục `app`, rồi giải nén **[AutoSub-update.zip](https://github.com/hieu2705/AutoSub/releases/latest/download/AutoSub-update.zip)** vào thư mục chứa `AutoSub.bat`. Đồng ý thay các tệp cùng tên trong `app`. Giữ nguyên `runtime`, `ffmpeg`, `models` và `data`.
 
-Từ v1.0.0, AutoSub kiểm tra GitHub khi mở và mỗi 6 giờ. Có thể bấm **Kiểm tra cập nhật** ở góc trên bên phải bất cứ lúc nào ứng dụng đang rảnh. Nếu thấy **Cập nhật v…**, bấm nút và xác nhận để tải, kiểm tra SHA-256, cài và mở lại. Danh sách tệp sẽ được xóa khi mở lại. Cài đặt, model và phụ đề đã xuất được giữ nguyên.
+Từ v1.0.0, AutoSub kiểm tra GitHub khi mở và mỗi 6 giờ. Khi không còn tab đang chạy hoặc chờ, bấm **Kiểm tra cập nhật** ở góc trên bên phải. Nếu thấy **Cập nhật v…**, bấm nút và xác nhận để tải, kiểm tra SHA-256, cài và mở lại. Danh sách tệp trong các tab sẽ đóng khi mở lại. AutoSub lưu cài đặt của tab đang xem và giữ nguyên model cùng phụ đề đã xuất.
 
 Nếu mất mạng, vẫn dùng được nhận dạng và dịch cục bộ. Nếu cần khôi phục mã cũ, đóng AutoSub và chép các tệp trong bản sao lưu tương ứng ở `data/updates/backup-…` về `app`. Khi gặp lỗi khởi động, chạy **Chan_doan.bat** và xem `data/portable_error.log`.
 
